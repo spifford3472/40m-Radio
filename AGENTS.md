@@ -20,7 +20,7 @@ Geoff's master handwritten notebook is the authority for approved goals, scope, 
 
 1. Define the goals, boundaries, and high-level definition of done with Geoff in the handwritten notebook. Use those decisions to draw the functional block diagram and identify the interfaces. Treat unresolved design parameters as open decisions.
 2. Begin construction with the radio's power distribution from the existing nominal 13.8 V DC supply. Make the first bench build a module intended for the radio. Verify the supply rails under load before powering additional modules.
-3. Develop and test the modules individually. The working sequence after power distribution is the audio amplifier and analog VFO, followed by the receive chain, then the SSB exciter and transmit chain. Prove receive operation before integrating the transmitter. Test the driver, power amplifier, and output filtering on the bench before antenna operation.
+3. Follow the [official module build order](BUILD_ORDER.md) and develop and test the modules individually. Prove receive operation before integrating the transmitter. Test the driver, power amplifier, and output filtering on the bench before antenna operation.
 4. Integrate only after the relevant module checks pass. Repeat affected measurements after changes to wiring, grounding, shielding, loads, or layout. Verify complete operation with the optional digital readout disconnected.
 
 ## Bench evidence and engineering records
